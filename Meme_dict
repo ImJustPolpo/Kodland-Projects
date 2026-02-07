@@ -1,0 +1,16 @@
+meme_dict = {
+            "CRINGE": "Qualcosa di eccezionalmente strano o imbarazzante",
+            "LOL": "Una risposta comune a qualcosa di divertente",
+            "LMAO": "Superlativo di LOL",
+            "LMFAO": "uguale a LMAO ma più volgare",
+            "SLAY": "espressione usata per fare un complimento a qualcuno perchè ha fatto un'azione / è in un certo stato",
+            "YAS KWEEN": "espressione usata per dire che qualcuno è favoloso",
+            "OMG": "abbreviazione di oh my god (o mio dio)",
+            "OML": "abbreviazione di oh my lord (o mio dio)",
+            "TUFF": "espressione usata per dire che qualcuno è fico"
+            }
+parola = input("Scrivi una parola che non capisci (usa solo lettere maiuscole!): ")
+if parola in meme_dict.keys():
+    print(meme_dict[parola])
+else:
+    print("Scusa! parola non trovata.")
